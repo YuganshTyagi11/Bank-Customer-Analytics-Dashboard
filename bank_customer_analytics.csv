@@ -1,0 +1,301 @@
+Customer ID,Name,Age,Gender,Region,Account Type,Balance,Transactions,Total Transaction Amount,Loan Status
+C0001,Customer_1,58,Male,North,Loan,49733.48,18,36955.33,Rejected
+C0002,Customer_2,65,Male,West,Savings,6929.65,28,12016.71,Rejected
+C0003,Customer_3,19,Male,West,Current,90392.6,36,40566.81,Approved
+C0004,Customer_4,66,Male,West,Loan,56296.4,28,47882.05,Pending
+C0005,Customer_5,24,Male,West,Savings,72436.9,45,30384.44,Approved
+C0006,Customer_6,64,Female,North,Credit Card,16681.24,38,41555.53,Rejected
+C0007,Customer_7,41,Male,North,Savings,132591.4,99,14824.7,Approved
+C0008,Customer_8,32,Male,West,Loan,91228.65,47,8551.38,Pending
+C0009,Customer_9,31,Female,North,Current,107293.84,32,8588.42,Pending
+C0010,Customer_10,35,Male,East,Savings,46580.57,5,40349.77,Pending
+C0011,Customer_11,35,Male,South,Loan,43312.68,64,20083.78,Rejected
+C0012,Customer_12,47,Male,East,Current,50078.87,72,27179.38,Rejected
+C0013,Customer_13,55,Female,West,Loan,44644.83,18,25721.55,Approved
+C0014,Customer_14,66,Male,North,Current,125861.76,88,21396.92,Approved
+C0015,Customer_15,42,Female,West,Loan,194244.6,2,34174.03,Approved
+C0016,Customer_16,61,Female,East,Savings,59406.53,21,22959.32,Rejected
+C0017,Customer_17,64,Female,South,Savings,174233.2,39,42162.63,Rejected
+C0018,Customer_18,56,Male,South,Loan,152739.65,70,47698.24,Rejected
+C0019,Customer_19,18,Female,West,Savings,23261.68,47,43996.73,Pending
+C0020,Customer_20,33,Male,South,Savings,18045.04,63,40893.15,Rejected
+C0021,Customer_21,67,Male,South,Credit Card,189422.89,22,13620.3,Rejected
+C0022,Customer_22,45,Male,South,Loan,80399.47,86,32668.96,Pending
+C0023,Customer_23,51,Female,North,Current,45714.77,44,1541.2,Rejected
+C0024,Customer_24,32,Male,North,Savings,141860.35,8,11832.62,Approved
+C0025,Customer_25,39,Male,South,Loan,134126.58,28,27192.08,Rejected
+C0026,Customer_26,54,Female,South,Credit Card,161691.9,25,5169.13,Rejected
+C0027,Customer_27,45,Female,West,Credit Card,93937.91,94,3181.47,Rejected
+C0028,Customer_28,59,Male,North,Credit Card,145914.5,14,12808.49,Approved
+C0029,Customer_29,52,Female,South,Credit Card,37514.12,60,12865.42,Approved
+C0030,Customer_30,46,Male,North,Savings,193830.26,97,42510.44,Approved
+C0031,Customer_31,44,Female,West,Current,173065.43,8,8649.54,Approved
+C0032,Customer_32,42,Female,West,Loan,85178.49,94,49773.42,Rejected
+C0033,Customer_33,60,Female,South,Current,60044.86,8,29169.42,Rejected
+C0034,Customer_34,21,Female,North,Savings,117251.34,65,46009.66,Rejected
+C0035,Customer_35,28,Male,North,Current,14635.75,9,33923.02,Approved
+C0036,Customer_36,43,Male,South,Savings,124256.92,54,33039.97,Rejected
+C0037,Customer_37,51,Female,East,Current,134275.47,41,12314.95,Pending
+C0038,Customer_38,26,Female,West,Loan,185874.65,10,961.12,Rejected
+C0039,Customer_39,54,Male,North,Current,101671.05,17,46696.34,Approved
+C0040,Customer_40,33,Female,East,Current,88198.73,70,35325.23,Rejected
+C0041,Customer_41,69,Male,East,Savings,187847.07,18,13591.06,Approved
+C0042,Customer_42,65,Male,East,Loan,121361.14,92,17472.57,Rejected
+C0043,Customer_43,58,Female,West,Loan,181161.96,7,5068.77,Pending
+C0044,Customer_44,35,Male,North,Loan,154452.73,82,49000.0,Approved
+C0045,Customer_45,65,Female,West,Savings,23262.9,89,45244.46,Rejected
+C0046,Customer_46,20,Female,South,Credit Card,26361.66,40,18550.25,Approved
+C0047,Customer_47,40,Male,South,Savings,71382.05,72,44264.67,Pending
+C0048,Customer_48,57,Male,South,Current,195265.0,23,44130.1,Approved
+C0049,Customer_49,29,Female,West,Current,54094.34,90,5850.73,Approved
+C0050,Customer_50,48,Male,South,Credit Card,70582.03,30,11534.72,Rejected
+C0051,Customer_51,30,Female,East,Loan,173006.24,99,14316.69,Rejected
+C0052,Customer_52,50,Female,East,Savings,23953.01,34,9339.11,Pending
+C0053,Customer_53,20,Male,West,Loan,145980.47,41,22101.5,Rejected
+C0054,Customer_54,25,Female,South,Loan,9832.92,56,583.72,Rejected
+C0055,Customer_55,61,Male,East,Credit Card,14924.79,86,46078.16,Rejected
+C0056,Customer_56,38,Male,East,Loan,133711.69,42,20418.82,Pending
+C0057,Customer_57,53,Male,South,Credit Card,133320.96,49,34027.24,Approved
+C0058,Customer_58,57,Female,West,Savings,61471.11,27,21779.46,Rejected
+C0059,Customer_59,56,Female,West,Credit Card,88989.8,28,25803.11,Rejected
+C0060,Customer_60,28,Male,East,Loan,19584.05,97,12126.0,Pending
+C0061,Customer_61,32,Male,South,Savings,10196.53,61,30758.06,Approved
+C0062,Customer_62,47,Female,South,Credit Card,99381.06,32,7804.78,Rejected
+C0063,Customer_63,18,Male,West,Current,36001.45,90,26138.91,Approved
+C0064,Customer_64,53,Male,North,Credit Card,27534.48,60,33545.1,Rejected
+C0065,Customer_65,56,Female,West,Credit Card,166283.26,71,22572.72,Approved
+C0066,Customer_66,65,Female,West,Loan,150603.58,82,14226.91,Rejected
+C0067,Customer_67,49,Male,East,Credit Card,16419.19,37,12107.43,Pending
+C0068,Customer_68,38,Male,South,Current,47021.03,89,8063.86,Approved
+C0069,Customer_69,22,Female,West,Loan,108979.62,54,3582.15,Pending
+C0070,Customer_70,42,Male,West,Credit Card,2173.32,46,15281.33,Pending
+C0071,Customer_71,44,Male,West,Current,55314.13,63,1936.73,Pending
+C0072,Customer_72,60,Female,South,Credit Card,183988.78,80,26939.12,Pending
+C0073,Customer_73,55,Male,North,Credit Card,28004.2,60,9495.59,Pending
+C0074,Customer_74,42,Female,South,Credit Card,66042.32,98,44042.18,Pending
+C0075,Customer_75,66,Female,East,Savings,94591.06,96,27201.24,Pending
+C0076,Customer_76,32,Male,North,Savings,189972.73,26,42041.83,Rejected
+C0077,Customer_77,27,Male,South,Credit Card,134222.31,73,47413.97,Pending
+C0078,Customer_78,62,Female,East,Current,121572.65,96,36058.68,Approved
+C0079,Customer_79,37,Male,North,Loan,115583.55,49,20134.39,Rejected
+C0080,Customer_80,30,Male,South,Savings,139741.41,39,42589.52,Rejected
+C0081,Customer_81,69,Male,North,Loan,107016.3,85,18843.26,Rejected
+C0082,Customer_82,59,Female,North,Credit Card,164643.85,14,21959.41,Pending
+C0083,Customer_83,58,Female,South,Credit Card,36051.26,67,48290.95,Pending
+C0084,Customer_84,57,Female,West,Credit Card,165321.19,76,13785.58,Approved
+C0085,Customer_85,23,Female,West,Current,150344.78,73,30711.42,Pending
+C0086,Customer_86,39,Male,West,Loan,37186.13,28,18063.84,Pending
+C0087,Customer_87,39,Female,East,Savings,103808.82,25,4737.84,Rejected
+C0088,Customer_88,44,Female,South,Credit Card,129534.68,63,22684.64,Approved
+C0089,Customer_89,23,Female,South,Credit Card,138665.64,40,33366.02,Pending
+C0090,Customer_90,48,Female,West,Loan,71010.29,59,13910.36,Pending
+C0091,Customer_91,32,Male,South,Loan,24791.39,69,47568.44,Rejected
+C0092,Customer_92,29,Male,South,Credit Card,56023.43,76,48842.05,Rejected
+C0093,Customer_93,56,Female,North,Current,59953.05,47,9382.36,Approved
+C0094,Customer_94,63,Male,East,Savings,194884.69,71,14960.76,Approved
+C0095,Customer_95,58,Female,North,Savings,115238.78,61,24196.35,Pending
+C0096,Customer_96,29,Male,East,Credit Card,23703.34,9,20335.02,Approved
+C0097,Customer_97,54,Male,South,Current,162417.27,39,4716.45,Approved
+C0098,Customer_98,25,Female,South,Credit Card,90652.38,57,15218.98,Rejected
+C0099,Customer_99,45,Female,North,Savings,189570.45,27,31462.99,Pending
+C0100,Customer_100,60,Male,South,Current,35588.9,10,8248.36,Pending
+C0101,Customer_101,46,Female,East,Savings,47063.77,91,14494.56,Pending
+C0102,Customer_102,22,Male,East,Current,85602.65,70,11628.07,Approved
+C0103,Customer_103,35,Male,North,Savings,34018.64,40,29954.68,Rejected
+C0104,Customer_104,36,Female,North,Credit Card,138046.92,90,20424.17,Pending
+C0105,Customer_105,50,Female,West,Savings,120009.3,56,36859.43,Rejected
+C0106,Customer_106,34,Male,North,Current,192420.31,74,29562.59,Approved
+C0107,Customer_107,66,Female,North,Current,94629.66,84,22390.36,Pending
+C0108,Customer_108,29,Female,West,Savings,94532.07,53,16998.77,Rejected
+C0109,Customer_109,24,Male,East,Credit Card,139041.06,37,33297.89,Pending
+C0110,Customer_110,70,Male,West,Savings,63588.91,42,6238.12,Pending
+C0111,Customer_111,50,Male,West,Credit Card,11786.61,67,18408.08,Pending
+C0112,Customer_112,58,Female,North,Current,54144.19,17,46419.8,Pending
+C0113,Customer_113,62,Female,North,Savings,194656.22,78,40066.03,Rejected
+C0114,Customer_114,28,Female,North,Credit Card,19548.63,15,23341.67,Approved
+C0115,Customer_115,59,Male,West,Loan,102265.53,35,21066.77,Pending
+C0116,Customer_116,48,Male,West,Current,77333.62,77,25657.92,Approved
+C0117,Customer_117,22,Female,West,Loan,186915.43,65,13725.05,Approved
+C0118,Customer_118,36,Female,West,Current,89862.93,62,17583.64,Rejected
+C0119,Customer_119,66,Female,West,Loan,174050.73,90,12320.87,Pending
+C0120,Customer_120,32,Female,North,Loan,149196.33,91,45714.79,Pending
+C0121,Customer_121,42,Male,West,Savings,26123.01,76,16933.74,Approved
+C0122,Customer_122,46,Male,West,Savings,144766.32,53,43611.18,Approved
+C0123,Customer_123,22,Female,East,Loan,125028.62,51,32666.91,Pending
+C0124,Customer_124,61,Female,East,Credit Card,174604.22,5,31064.24,Approved
+C0125,Customer_125,58,Female,South,Savings,87360.32,13,38138.3,Rejected
+C0126,Customer_126,24,Female,South,Loan,180781.39,6,16556.55,Approved
+C0127,Customer_127,36,Female,East,Credit Card,29968.39,68,20896.56,Rejected
+C0128,Customer_128,68,Male,South,Current,16714.7,49,31175.66,Approved
+C0129,Customer_129,49,Male,South,Credit Card,127943.02,59,13138.67,Approved
+C0130,Customer_130,69,Female,East,Current,15698.52,45,49388.76,Pending
+C0131,Customer_131,58,Female,East,Credit Card,169215.48,26,49968.99,Pending
+C0132,Customer_132,24,Male,West,Loan,115387.57,90,15113.92,Rejected
+C0133,Customer_133,43,Female,North,Savings,182212.77,96,25088.0,Pending
+C0134,Customer_134,67,Male,East,Current,127686.96,80,12906.03,Rejected
+C0135,Customer_135,67,Male,North,Savings,62477.64,57,2151.54,Pending
+C0136,Customer_136,64,Male,North,Loan,66017.11,54,9194.18,Approved
+C0137,Customer_137,68,Female,East,Current,52137.05,62,48385.51,Pending
+C0138,Customer_138,65,Female,North,Credit Card,192615.77,19,37830.5,Approved
+C0139,Customer_139,61,Female,East,Savings,158345.71,2,13590.7,Approved
+C0140,Customer_140,47,Female,East,Credit Card,164661.04,48,5863.13,Approved
+C0141,Customer_141,48,Male,East,Current,129882.82,82,41280.84,Rejected
+C0142,Customer_142,37,Female,North,Current,10024.02,5,15566.05,Pending
+C0143,Customer_143,25,Male,South,Current,78340.52,48,33689.07,Rejected
+C0144,Customer_144,62,Female,South,Credit Card,131329.46,63,30974.78,Pending
+C0145,Customer_145,20,Female,South,Credit Card,89494.48,31,42844.78,Approved
+C0146,Customer_146,61,Female,East,Savings,80229.79,25,48426.24,Pending
+C0147,Customer_147,23,Male,North,Savings,157572.12,32,49446.63,Rejected
+C0148,Customer_148,31,Male,South,Current,162797.54,30,16763.7,Approved
+C0149,Customer_149,68,Male,East,Current,197517.93,70,12907.38,Approved
+C0150,Customer_150,25,Male,South,Savings,72290.21,31,29648.22,Approved
+C0151,Customer_151,29,Female,North,Current,148601.89,68,6125.64,Approved
+C0152,Customer_152,48,Female,East,Savings,90949.08,29,47298.07,Approved
+C0153,Customer_153,64,Female,West,Savings,13104.26,62,42441.28,Pending
+C0154,Customer_154,61,Male,West,Credit Card,15624.65,11,16444.54,Approved
+C0155,Customer_155,22,Male,East,Loan,76799.98,77,26762.56,Pending
+C0156,Customer_156,50,Female,North,Savings,170705.75,84,43946.46,Rejected
+C0157,Customer_157,64,Male,West,Credit Card,177730.11,53,17277.12,Pending
+C0158,Customer_158,43,Female,North,Loan,85926.04,86,13117.04,Approved
+C0159,Customer_159,61,Female,North,Savings,166522.61,12,21877.89,Rejected
+C0160,Customer_160,65,Female,South,Savings,117706.55,72,28303.33,Rejected
+C0161,Customer_161,25,Female,East,Credit Card,173750.34,93,3046.58,Pending
+C0162,Customer_162,56,Female,East,Savings,116005.79,28,8159.14,Pending
+C0163,Customer_163,32,Male,East,Loan,23862.18,36,28917.95,Pending
+C0164,Customer_164,53,Male,East,Savings,36902.8,90,38239.27,Pending
+C0165,Customer_165,40,Male,South,Current,113697.9,52,3944.48,Rejected
+C0166,Customer_166,58,Male,North,Current,75862.69,59,17374.35,Pending
+C0167,Customer_167,37,Female,North,Savings,31960.4,97,31082.99,Rejected
+C0168,Customer_168,23,Female,West,Credit Card,97646.68,57,21002.1,Approved
+C0169,Customer_169,66,Male,East,Credit Card,23067.06,87,34085.07,Pending
+C0170,Customer_170,51,Female,North,Current,79657.42,77,3211.71,Approved
+C0171,Customer_171,37,Male,South,Loan,58599.98,16,882.63,Rejected
+C0172,Customer_172,45,Male,South,Credit Card,106983.89,30,25262.99,Rejected
+C0173,Customer_173,69,Female,North,Credit Card,172491.11,6,22092.87,Pending
+C0174,Customer_174,22,Female,West,Credit Card,142190.29,54,14831.0,Pending
+C0175,Customer_175,19,Female,South,Credit Card,166573.16,47,4862.43,Approved
+C0176,Customer_176,33,Female,West,Savings,79757.57,40,37417.34,Approved
+C0177,Customer_177,39,Male,North,Savings,106590.36,25,45343.18,Pending
+C0178,Customer_178,40,Male,South,Savings,30142.4,26,9088.2,Approved
+C0179,Customer_179,66,Male,South,Credit Card,93326.66,73,38113.92,Pending
+C0180,Customer_180,61,Female,East,Current,88512.8,61,22389.3,Pending
+C0181,Customer_181,68,Female,North,Loan,101960.04,40,23356.25,Approved
+C0182,Customer_182,21,Female,East,Savings,129288.63,12,30942.92,Rejected
+C0183,Customer_183,42,Female,North,Credit Card,181900.94,74,32765.95,Pending
+C0184,Customer_184,56,Female,South,Savings,90654.1,44,49128.09,Approved
+C0185,Customer_185,50,Male,North,Current,141816.72,57,26441.39,Rejected
+C0186,Customer_186,28,Female,East,Loan,78095.9,100,17249.17,Rejected
+C0187,Customer_187,21,Female,North,Loan,19806.68,87,19634.93,Pending
+C0188,Customer_188,64,Male,East,Savings,116965.16,19,45878.95,Pending
+C0189,Customer_189,59,Female,South,Savings,62606.8,49,32352.92,Pending
+C0190,Customer_190,70,Male,North,Credit Card,102189.21,3,18448.58,Approved
+C0191,Customer_191,31,Female,West,Current,46082.07,18,8169.79,Pending
+C0192,Customer_192,68,Male,North,Loan,175402.16,80,6986.93,Pending
+C0193,Customer_193,27,Male,South,Current,144515.42,6,20837.5,Rejected
+C0194,Customer_194,64,Male,West,Loan,150725.84,58,12083.15,Approved
+C0195,Customer_195,37,Female,South,Loan,135983.06,74,49229.77,Pending
+C0196,Customer_196,67,Female,West,Credit Card,193287.36,26,40162.33,Approved
+C0197,Customer_197,34,Male,West,Loan,111353.61,14,35714.35,Rejected
+C0198,Customer_198,25,Female,North,Current,55285.47,66,7793.76,Pending
+C0199,Customer_199,23,Male,West,Loan,186163.91,54,3136.22,Rejected
+C0200,Customer_200,41,Male,West,Savings,75607.62,4,16274.9,Approved
+C0201,Customer_201,63,Female,South,Current,8622.34,61,34955.56,Approved
+C0202,Customer_202,66,Female,West,Savings,181265.64,3,13168.23,Approved
+C0203,Customer_203,53,Female,North,Loan,48290.41,16,2863.6,Pending
+C0204,Customer_204,58,Female,North,Savings,167500.86,64,30038.58,Approved
+C0205,Customer_205,58,Male,South,Loan,86418.54,79,17964.39,Rejected
+C0206,Customer_206,44,Male,North,Loan,14468.19,68,27432.06,Rejected
+C0207,Customer_207,53,Male,West,Credit Card,9663.35,50,49061.45,Pending
+C0208,Customer_208,65,Male,East,Savings,69615.7,94,33026.67,Approved
+C0209,Customer_209,67,Female,South,Savings,71107.51,44,40768.69,Approved
+C0210,Customer_210,67,Female,West,Current,162488.04,9,35944.23,Pending
+C0211,Customer_211,20,Female,South,Savings,158430.73,6,16121.99,Pending
+C0212,Customer_212,50,Female,West,Loan,8287.53,83,9959.62,Pending
+C0213,Customer_213,67,Male,East,Loan,25770.53,48,22129.09,Pending
+C0214,Customer_214,65,Female,West,Loan,194770.99,64,34757.39,Pending
+C0215,Customer_215,69,Female,North,Credit Card,16706.47,78,49757.36,Approved
+C0216,Customer_216,52,Female,East,Savings,16933.71,85,15134.18,Pending
+C0217,Customer_217,56,Female,South,Credit Card,70957.85,6,36477.31,Pending
+C0218,Customer_218,57,Female,East,Savings,15933.19,82,20607.41,Rejected
+C0219,Customer_219,69,Male,North,Current,169885.19,87,39174.94,Approved
+C0220,Customer_220,26,Male,South,Loan,73067.97,73,2103.07,Approved
+C0221,Customer_221,61,Female,East,Loan,89343.92,10,28909.13,Rejected
+C0222,Customer_222,41,Female,East,Loan,50672.72,15,1782.71,Approved
+C0223,Customer_223,49,Female,North,Loan,155217.93,91,22590.52,Rejected
+C0224,Customer_224,36,Female,South,Savings,28009.96,10,22876.11,Rejected
+C0225,Customer_225,46,Male,East,Loan,142198.56,71,27337.48,Pending
+C0226,Customer_226,28,Male,East,Current,25151.13,26,39707.25,Approved
+C0227,Customer_227,68,Female,North,Loan,111250.27,48,23636.59,Rejected
+C0228,Customer_228,26,Male,North,Loan,80233.84,92,36084.05,Rejected
+C0229,Customer_229,44,Female,North,Current,194503.57,83,4171.17,Pending
+C0230,Customer_230,61,Female,South,Current,153788.55,17,21914.61,Approved
+C0231,Customer_231,25,Male,East,Current,33231.42,91,11660.78,Rejected
+C0232,Customer_232,36,Male,East,Current,127376.36,71,14085.33,Rejected
+C0233,Customer_233,37,Male,South,Current,35068.92,80,36171.32,Rejected
+C0234,Customer_234,39,Male,North,Savings,10046.9,83,38665.61,Pending
+C0235,Customer_235,59,Male,West,Savings,100109.57,81,27506.09,Rejected
+C0236,Customer_236,37,Female,South,Credit Card,60189.34,10,34586.37,Approved
+C0237,Customer_237,46,Female,West,Credit Card,41600.58,78,7611.6,Rejected
+C0238,Customer_238,38,Female,West,Current,152372.33,66,28301.74,Pending
+C0239,Customer_239,33,Female,North,Loan,90469.61,19,5292.18,Pending
+C0240,Customer_240,42,Female,South,Current,162882.09,74,36195.86,Approved
+C0241,Customer_241,66,Male,West,Credit Card,100253.18,40,25119.83,Approved
+C0242,Customer_242,43,Female,South,Current,117085.48,7,3001.75,Pending
+C0243,Customer_243,56,Female,East,Savings,169587.3,56,7129.78,Pending
+C0244,Customer_244,64,Female,West,Loan,10003.24,7,28728.94,Approved
+C0245,Customer_245,41,Female,North,Credit Card,101346.85,98,27717.93,Rejected
+C0246,Customer_246,61,Male,South,Savings,79386.84,44,28112.68,Pending
+C0247,Customer_247,66,Male,South,Credit Card,100515.5,6,2426.24,Rejected
+C0248,Customer_248,39,Female,West,Current,121645.84,66,7419.16,Rejected
+C0249,Customer_249,38,Male,West,Loan,119151.21,65,41500.32,Rejected
+C0250,Customer_250,49,Female,West,Savings,74303.2,87,5925.43,Pending
+C0251,Customer_251,55,Female,North,Credit Card,53840.56,84,39253.75,Rejected
+C0252,Customer_252,54,Male,North,Credit Card,34931.9,81,36198.55,Pending
+C0253,Customer_253,27,Male,North,Savings,38966.08,57,16027.78,Approved
+C0254,Customer_254,44,Male,West,Credit Card,174690.72,95,36506.4,Rejected
+C0255,Customer_255,26,Male,East,Credit Card,105569.95,41,47855.93,Pending
+C0256,Customer_256,52,Female,East,Loan,122405.24,25,47888.2,Pending
+C0257,Customer_257,53,Female,South,Loan,154463.68,91,10760.25,Rejected
+C0258,Customer_258,49,Female,West,Loan,112537.03,93,14036.15,Approved
+C0259,Customer_259,54,Female,West,Loan,190967.16,19,14877.41,Pending
+C0260,Customer_260,63,Male,East,Credit Card,131538.44,96,24214.42,Approved
+C0261,Customer_261,70,Female,East,Current,22736.09,95,29548.11,Approved
+C0262,Customer_262,21,Male,South,Savings,20939.39,43,36009.22,Approved
+C0263,Customer_263,61,Male,North,Current,81974.58,61,24133.7,Approved
+C0264,Customer_264,66,Female,East,Loan,129533.69,99,4928.31,Rejected
+C0265,Customer_265,32,Male,South,Credit Card,176566.75,23,46729.17,Approved
+C0266,Customer_266,43,Female,South,Loan,175471.89,2,15270.41,Rejected
+C0267,Customer_267,24,Female,East,Credit Card,197830.79,70,26453.77,Approved
+C0268,Customer_268,50,Female,East,Current,161953.96,43,8543.47,Pending
+C0269,Customer_269,59,Female,South,Savings,147586.96,38,28605.17,Approved
+C0270,Customer_270,29,Female,West,Loan,18260.82,86,5221.56,Approved
+C0271,Customer_271,48,Female,South,Savings,52896.27,31,22613.41,Pending
+C0272,Customer_272,39,Female,North,Loan,131082.99,89,12196.98,Rejected
+C0273,Customer_273,25,Female,East,Current,81677.91,65,46193.75,Rejected
+C0274,Customer_274,67,Female,North,Loan,74141.24,29,11346.87,Approved
+C0275,Customer_275,48,Male,West,Loan,83753.28,71,45683.45,Rejected
+C0276,Customer_276,69,Male,South,Savings,105575.82,68,35336.42,Approved
+C0277,Customer_277,54,Male,North,Current,114967.63,20,8644.59,Rejected
+C0278,Customer_278,46,Male,South,Credit Card,19097.39,66,22551.39,Approved
+C0279,Customer_279,47,Male,West,Credit Card,113218.33,72,23387.73,Pending
+C0280,Customer_280,64,Male,West,Loan,163474.19,96,11286.11,Approved
+C0281,Customer_281,20,Female,East,Savings,108691.54,8,46761.85,Approved
+C0282,Customer_282,48,Male,East,Credit Card,36816.28,18,38408.47,Rejected
+C0283,Customer_283,59,Female,East,Credit Card,90258.89,49,19094.45,Rejected
+C0284,Customer_284,60,Male,East,Savings,36516.25,69,19956.4,Approved
+C0285,Customer_285,64,Male,North,Savings,195719.65,60,33838.24,Rejected
+C0286,Customer_286,45,Female,South,Current,92664.43,20,14144.66,Rejected
+C0287,Customer_287,66,Male,North,Credit Card,123369.72,3,12412.98,Approved
+C0288,Customer_288,24,Male,West,Savings,49702.1,6,20412.13,Approved
+C0289,Customer_289,52,Male,North,Current,101275.27,38,12091.0,Rejected
+C0290,Customer_290,54,Female,East,Current,61051.12,19,49291.93,Rejected
+C0291,Customer_291,32,Female,East,Loan,13130.57,76,44045.84,Approved
+C0292,Customer_292,58,Female,West,Savings,194485.76,83,33731.45,Rejected
+C0293,Customer_293,38,Female,West,Current,60677.81,24,37843.6,Pending
+C0294,Customer_294,33,Male,East,Current,161349.46,8,28338.1,Pending
+C0295,Customer_295,53,Male,West,Current,51744.13,43,32511.94,Pending
+C0296,Customer_296,41,Male,South,Savings,54423.86,87,30445.99,Approved
+C0297,Customer_297,22,Male,South,Credit Card,42568.93,43,15507.81,Approved
+C0298,Customer_298,31,Male,North,Credit Card,182973.82,90,30417.88,Approved
+C0299,Customer_299,43,Male,East,Loan,76751.69,69,32611.71,Pending
+C0300,Customer_300,34,Female,West,Credit Card,20623.04,93,23739.78,Pending
